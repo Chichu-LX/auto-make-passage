@@ -30,7 +30,7 @@ dependencies = [
   "langgraph==1.2.11",
   "openai>=2.26,<3",
   "pydantic>=2.12,<3",
-  "pypdf>=5,<7",
+  "pypdf>=5,<8",
   "py7zr>=1.0,<2",
   "tavily-python>=0.7,<1",
 ]
